@@ -7,9 +7,16 @@ redirect_from:
   - /about.html
 ---
 # Overall
-About Me
-Hi, I'm Shang Wang (pronounced "Shang" as in Shanghai, and "Wang" like "song" with a "w").
-I am a fourth-year undergraduate majoring in Mathematics with Computer Science at Guangdong Technion – Israel Institute of Technology (GTIIT), expected to graduate in Fall 2028. Focusing on Applied Mathematics, I am broadly interested in AI for Science and Formal Methods × AI.
-Currently, I am conducting research on the Maxwell Conjecture under the supervision of Prof. Boris Shapiro. I also serve as a problem provider and Lean reviewer for the OpenRSI project.
 
+Hello! My name is Shang Wang (my first name is pronounced roughly like the "Shang" in "Shanghai," and my last name sounds like "song" with a "w").
 
+I am a fourth-year undergraduate in Mathematics with Computer Science at [Guangdong
+Technion – Israel Institute of Technology](https://www.gtiit.edu.cn/en/index.aspx) in Shantou, China, and I'm excepted to graduate at **2028 Fall**. 
+
+My academic focus is Applied Mathematics, with a strong interest in **AI for Science** and the intersection of **Formal Methods x AI**.
+
+Currently, I'm co-working with professor Boris Shapiro[(his website)](https://staff.math.su.se/shapiro/) for **[Maxwell Conjecture](https://arxiv.org/abs/math-ph/0409009)**.
+
+I was also invited to **[OpenRSI](https://openrsi.foundation/openrsi-physics/#about)** project as a problem provider and Lean reviewer.
+
+I am currently looking for a research internship in 2027, and I am open to both remote and on-site opportunities. (Due to visa considerations, an on-site internship would ideally take place between August and December.)
